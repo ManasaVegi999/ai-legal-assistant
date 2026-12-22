@@ -122,3 +122,10 @@ This project provides general educational information, not legal advice. It does
 GitHub: https://github.com/ManasaVegi999
 
 Repository: https://github.com/ManasaVegi999/ai-legal-assistant
+
+
+## Reusable AI agent skill
+
+This repository also includes [SKILL.md](./SKILL.md), a reusable instruction set for compatible AI agents. It guides an agent through Indian legal question answering and document review, including jurisdiction checks, source verification, privacy safeguards, risk identification, and appropriate legal disclaimers.
+
+The skill instructions are separate from the React web application's runtime code.
